@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "global": {
+    "styles": [
+      "/assets/css/page-home.css"
+    ],
+    "scripts": [
+      "/assets/js/home.js"
+    ]
+  },
+  "elementor_kit": {
+    "colors": [
+      {
+        "_id": "primary",
+        "title": "Orange",
+        "color": "#F5852A"
+      },
+      {
+        "_id": "secondary",
+        "title": "Soft Green",
+        "color": "#A6C09B"
+      },
+      {
+        "_id": "text",
+        "title": "Ink",
+        "color": "#2F302C"
+      },
+      {
+        "_id": "accent",
+        "title": "Orange Deep",
+        "color": "#DB6811"
+      },
+      {
+        "_id": "cream",
+        "title": "Off White",
+        "color": "#FAF6F0"
+      },
+      {
+        "_id": "paper",
+        "title": "Paper",
+        "color": "#FFFDF9"
+      },
+      {
+        "_id": "green_deep",
+        "title": "Green Deep",
+        "color": "#2F3A2E"
+      },
+      {
+        "_id": "green_button",
+        "title": "Green Button",
+        "color": "#58704F"
+      },
+      {
+        "_id": "line",
+        "title": "Hairline",
+        "color": "#E8E0D5"
+      }
+    ],
+    "typography": [
+      {
+        "_id": "primary",
+        "title": "Display",
+        "font_family": "Fraunces",
+        "font_weight": "400",
+        "line_height": 1.05,
+        "letter_spacing": -0.035
+      },
+      {
+        "_id": "secondary",
+        "title": "Heading",
+        "font_family": "Fraunces",
+        "font_weight": "500",
+        "line_height": 1.1,
+        "letter_spacing": -0.025
+      },
+      {
+        "_id": "text",
+        "title": "Body",
+        "font_family": "Nunito Sans",
+        "font_weight": "400",
+        "line_height": 1.6,
+        "letter_spacing": 0.01
+      },
+      {
+        "_id": "accent",
+        "title": "Label",
+        "font_family": "Nunito Sans",
+        "font_weight": "700",
+        "line_height": 1.2,
+        "letter_spacing": 0.16
+      }
+    ]
+  },
+  "aliases": {
+    "front-page": "home"
+  },
+  "pages": {
+    "home": {
+      "styles": [],
+      "scripts": []
+    },
+    "services": {
+      "styles": [],
+      "scripts": []
+    },
+    "for-teens": {
+      "styles": [],
+      "scripts": []
+    },
+    "resources": {
+      "styles": [],
+      "scripts": []
+    },
+    "privacy": {
+      "styles": [],
+      "scripts": []
+    },
+    "anxiety": {
+      "styles": [],
+      "scripts": []
+    },
+    "depression": {
+      "styles": [],
+      "scripts": []
+    },
+    "adhd": {
+      "styles": [],
+      "scripts": []
+    },
+    "relationships": {
+      "styles": [],
+      "scripts": []
+    },
+    "grief-and-loss": {
+      "styles": [],
+      "scripts": []
+    }
+  }
+}

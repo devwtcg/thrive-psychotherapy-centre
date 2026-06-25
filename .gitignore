@@ -1,0 +1,5 @@
+.claude/
+serve.js
+.vercel/
+node_modules/
+.DS_Store
